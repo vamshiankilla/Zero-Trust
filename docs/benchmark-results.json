@@ -1,0 +1,72 @@
+{
+  "work_points": [
+    [
+      1,
+      200
+    ],
+    [
+      10,
+      300
+    ],
+    [
+      50,
+      500
+    ]
+  ],
+  "results": [
+    {
+      "path": "Direct (no PEP/PDP)",
+      "concurrency": 1,
+      "requests": 200,
+      "avg_ms": 14.8,
+      "p99_ms": 22.9,
+      "req_per_s": 66.8,
+      "error_pct": 0.0
+    },
+    {
+      "path": "Through-chain",
+      "concurrency": 1,
+      "requests": 200,
+      "avg_ms": 19.8,
+      "p99_ms": 28.3,
+      "req_per_s": 50.2,
+      "error_pct": 0.0
+    },
+    {
+      "path": "Direct (no PEP/PDP)",
+      "concurrency": 10,
+      "requests": 300,
+      "avg_ms": 126.4,
+      "p99_ms": 170.4,
+      "req_per_s": 78.1,
+      "error_pct": 0.0
+    },
+    {
+      "path": "Through-chain",
+      "concurrency": 10,
+      "requests": 300,
+      "avg_ms": 154.6,
+      "p99_ms": 231.6,
+      "req_per_s": 64.0,
+      "error_pct": 0.0
+    },
+    {
+      "path": "Direct (no PEP/PDP)",
+      "concurrency": 50,
+      "requests": 500,
+      "avg_ms": 633.4,
+      "p99_ms": 1000.0,
+      "req_per_s": 75.7,
+      "error_pct": 0.0
+    },
+    {
+      "path": "Through-chain",
+      "concurrency": 50,
+      "requests": 500,
+      "avg_ms": 669.3,
+      "p99_ms": 903.5,
+      "req_per_s": 71.5,
+      "error_pct": 0.0
+    }
+  ]
+}
